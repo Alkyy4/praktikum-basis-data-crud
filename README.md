@@ -1,9 +1,9 @@
 # Praktikum Basis Data — Sistem Informasi Perpustakaan (CRUD Multi-Stack)
 
 **Identitas Mahasiswa:**
-- **Nama:** [Isi Nama Lengkap Kamu]
-- **NIM:** [Isi NIM Kamu]
-- **Kelas:** [Isi Kelas Kamu]
+- **Nama:** Muhammad_Rizky_Al_Akhsan
+- **NIM:** 26091397178
+- **Kelas:** 2026_E
 
 ---
 
